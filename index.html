@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        
+        .foto-profil {
+            width: 150px;
+            border-radius: 50%;
+            border: 4px solid #ff1493;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Profil Digital Maru</h2>
+    
+    <img src="1.jpg" alt="Foto Maru" class="foto-profil">
+
+    <p>Halo,ini adalah Data tentang diriku!</p>
+
+    <h3>Pencet Tombol di Bawah Ini:</h3>
+    
+    <button onclick="document.getElementById('info-maru').innerHTML = 'Aku adalah siswa jurusan Geomatika dan Survei Pemetaan.'" style="padding: 8px; margin: 5px; border-radius: 5px; border: none; background-color: #ffb6c1;">Pendidikan</button>
+    
+    <button onclick="document.getElementById('info-maru').innerHTML = 'Aku hobi main game PJSK dan mendengarkan lagu J-Pop atau Vocaloid.'" style="padding: 8px; margin: 5px; border-radius: 5px; border: none; background-color: #ffb6c1;">Hobi</button>
+    
+    <button onclick="document.getElementById('info-maru').innerHTML = 'Saat membuat karya atau desain, aku biasa menggunakan nama alias Chelsz.'" style="padding: 8px; margin: 5px; border-radius: 5px; border: none; background-color: #ffb6c1;">Nama Alias</button>
+
+    <div style="background-color: white; padding: 15px; margin-top: 15px; border-radius: 10px; border: 2px dashed #ff1493;">
+        <p id="info-maru" style="font-weight: bold; color: #4b0082;">Pilih salah satu tombol di atas untuk melihat info tentangku.</p>
+    </div>
+    <br>
+    <hr style="border: 1px solid #ffb6c1; width: 80%;">
+    <br>
+
+    <h3>Video Favoritku:</h3>
+    
+    <iframe width="300" height="169" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 10px; border: 3px solid #ff1493;"></iframe>
+
+    <br><br>
+    
+</body>
+</html>
